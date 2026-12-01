@@ -10,6 +10,7 @@ Sejá muito Bem Vindo ao meu perfil do GITHUB! Aqui encontrar projetos que refle
 - 💄​ Também começando na área da maquiagem, social, eventos, dia dia, artistíca;
 - 👶​ Sou ótima com crianças e nas horas vagas babá;
 - 🎨 No tempo livre faço pinturas em um sketchbook​ com lápis de cor e/ou tinta;
+- 💪🏽Faço musculação e no mês de novembro comecei no 🥊 muay thay e no boxe 
 
 
 
